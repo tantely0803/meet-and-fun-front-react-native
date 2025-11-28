@@ -1,0 +1,50 @@
+{
+  "expo": {
+    "name": "Meet and fun",
+    "owner": "meetandfun",
+    "slug": "meet-and-fun",
+    "version": "1.0.0",
+    "platforms": [
+      "ios",
+      "android"
+    ],
+
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+
+    "userInterfaceStyle": "light",
+
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "bundleIdentifier": "fr.akartis.meetmefun",
+      "supportsTablet": false,
+      "buildNumber" : "1.0.0"
+    },
+
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#FFFFFF"
+      },
+
+      "package": "fr.akartis.meetmefun",
+     
+      "versionCode": 1
+    },
+    
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
